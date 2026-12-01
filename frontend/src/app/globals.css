@@ -1,0 +1,10 @@
+/* Entrada dos estilos. Edite cada assunto na pasta assets/styles. */
+
+@import '../assets/styles/tailwind.css';
+@import '../assets/styles/base.css';
+@import '../assets/styles/layout.css';
+@import '../assets/styles/dashboard.css';
+@import '../assets/styles/tables.css';
+@import '../assets/styles/forms.css';
+@import '../assets/styles/auth.css';
+@import '../assets/styles/responsive.css';

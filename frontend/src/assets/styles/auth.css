@@ -1,0 +1,155 @@
+/* Login, cadastro e página de erro */
+
+.login-page {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  min-height: 100vh;
+}
+
+.login-story {
+  padding: 45px 60px;
+  background: #174c41;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 70px;
+  position: relative;
+  overflow: hidden;
+}
+
+.login-story:after {
+  content: '';
+  position: absolute;
+  width: 500px;
+  height: 500px;
+  border-radius: 50%;
+  border: 1px solid #ffffff0b;
+  bottom: -300px;
+  right: -200px;
+  pointer-events: none;
+}
+
+.login-story .brand {
+  color: white;
+  font-size: 30px;
+}
+
+.login-story .brand-mark {
+  background: #ffffff13;
+}
+
+.login-story .eyebrow {
+  color: #b0d595;
+}
+
+.login-story h1 {
+  font-size: clamp(40px, 4.7vw, 68px);
+  line-height: 1.1;
+  font-weight: 550;
+  letter-spacing: -2.5px;
+  margin: 22px 0;
+}
+
+.login-story h1 em {
+  font-style: normal;
+  color: var(--lime);
+}
+
+.login-story p {
+  color: #bad0be;
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+.login-story > small {
+  font-size: 9px;
+  color: #a7bca6;
+  letter-spacing: 1.5px;
+}
+
+.story-cards {
+  margin-top: 35px;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.story-cards > div {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  font-size: 12px;
+  color: #d8e6d4;
+}
+
+.story-cards svg {
+  color: #b9da9b;
+}
+
+.login-form {
+  display: grid;
+  place-items: center;
+  padding: 45px;
+  background: #fcfdf9;
+}
+
+.login-box {
+  width: 100%;
+  max-width: 350px;
+}
+
+.login-box h2 {
+  font-size: 30px;
+  letter-spacing: -1px;
+  margin: 18px 0 12px;
+}
+
+.login-box > p {
+  margin-bottom: 30px;
+  font-size: 13px;
+}
+
+.login-box form {
+  margin-top: 30px;
+}
+
+.login-box .full {
+  margin-top: 8px;
+}
+
+.login-switch {
+  text-align: center;
+  font-size: 12px !important;
+  margin: 25px 0 0 !important;
+}
+
+.login-switch a {
+  color: #34714d;
+  font-weight: 650;
+}
+
+.not-found {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  padding: 30px;
+  text-align: center;
+}
+
+.not-found > span {
+  font-size: 110px;
+  font-weight: 700;
+  color: #bad19e;
+}
+
+.not-found > p {
+  max-width: 440px;
+  line-height: 1.7;
+}
+
+.not-found .primary {
+  margin-top: 20px;
+}

@@ -1,0 +1,134 @@
+/* Tabelas, filtros e estados vazios */
+
+.table-wrap {
+  overflow-x: auto;
+}
+
+table {
+  border-collapse: collapse;
+  width: 100%;
+  font-size: 12px;
+  text-align: left;
+}
+
+th {
+  padding: 14px 25px;
+  background: #f9fbf6;
+  color: #8b968a;
+  font-weight: 500;
+  font-size: 11px;
+  white-space: nowrap;
+}
+
+td {
+  padding: 18px 25px;
+  border-bottom: 1px solid #f0f3eb;
+  color: #66796b;
+}
+
+td strong {
+  font-weight: 550;
+  color: #314e3c;
+}
+
+td .positive,
+td.positive strong {
+  color: #4c845a;
+}
+
+.nowrap {
+  white-space: nowrap;
+}
+
+.actions-col {
+  text-align: right;
+}
+
+.row-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 5px;
+}
+
+.table-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 25px;
+  font-size: 11px;
+  color: #8a998c;
+}
+
+.table-footer strong {
+  font-size: 14px;
+  color: #36523d;
+}
+
+.badge {
+  display: inline-block;
+  border-radius: 20px;
+  padding: 6px 10px;
+  font-size: 10px;
+  white-space: nowrap;
+}
+
+.badge.receita {
+  background: #edf5e8;
+  color: #669451;
+}
+
+.badge.despesa {
+  background: #f9eee5;
+  color: #b58963;
+}
+
+.badge.investimento {
+  background: #eef0fa;
+  color: #7c80a7;
+}
+
+.badge.pendente {
+  background: #fcf4de;
+  color: #a58b43;
+}
+
+.cell-note {
+  display: block;
+  margin-top: 5px;
+  font-size: 10px;
+  color: #899676;
+}
+
+.search {
+  width: 260px;
+  font-size: 12px !important;
+  max-width: 100%;
+  background: #fafcf8 !important;
+}
+
+.empty {
+  padding: 45px 24px;
+  text-align: center;
+}
+
+.empty-icon {
+  display: grid;
+  place-items: center;
+  width: 62px;
+  height: 62px;
+  background: #f0f5e8;
+  border-radius: 50%;
+  margin: 0 auto 20px;
+  color: #79946e;
+}
+
+.empty h3 {
+  font-size: 16px;
+  margin-bottom: 10px;
+}
+
+.empty p {
+  font-size: 12px;
+  max-width: 360px;
+  margin: 0 auto;
+}

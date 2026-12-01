@@ -1,0 +1,5 @@
+/* Sem o reset global (Preflight), para manter os estilos existentes. */
+@layer theme;
+@import 'tailwindcss/theme.css' layer(theme) prefix(tw);
+/* Utilitários sem layer permitem que as classes prevaleçam sobre h1 e p do CSS atual. */
+@import 'tailwindcss/utilities.css' prefix(tw);
